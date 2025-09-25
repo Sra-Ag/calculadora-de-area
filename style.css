@@ -1,0 +1,129 @@
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  
+  /* Fundo com imagem */
+  background: url("https://wallpapers.com/images/hd/mathematics-background-4y28l994vq4o0vml.jpg") no-repeat center center fixed;
+  background-size: cover;
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+@media (max-width: 768px) { /* telas até 768px (tablets/celulares) */
+  body {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 480px) { /* telas até 480px (celulares pequenos) */
+  body {
+    font-size: 14px;
+  }
+}
+
+/* Caixa central */
+.container {
+  background: rgba(255, 255, 255, 0.9); /* fundo branco com transparência */
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.25);
+  width: 380px;
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+label {
+  font-weight: bold;
+}
+
+select, input, button {
+  display: block;
+  width: 100%;
+  margin-bottom: 15px;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #bbb;
+  font-size: 14px;
+}
+
+button {
+  background: linear-gradient(135deg, #4400ff, #3600b3);
+  color: white;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+#resultado {
+  font-weight: bold;
+  text-align: center;
+  margin-top: 15px;
+  font-size: 18px;
+  color: #222;
+}
+
+/* Animação suave */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.container {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  width: 350px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+label, select, input, button {
+  display: block;
+  width: 100%;
+  margin-bottom: 15px;
+}
+
+input {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+button {
+  background: #8400ff;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+button:hover {
+  background: #4500b3;
+}
+
+#resultado {
+  font-weight: bold;
+  text-align: center;
+  margin-top: 20px;
+}

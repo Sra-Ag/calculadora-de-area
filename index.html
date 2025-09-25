@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Calculadora de Áreas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Calculadora de Áreas</h1>
+
+    <label for="figura">Escolha a figura:</label>
+    <select id="figura" onchange="mostrarCampos()">
+      <option value="">-- Selecione --</option>
+      <option value="quadrado">Quadrado</option>
+      <option value="retangulo">Retângulo</option>
+      <option value="paralelogramo">Paralelogramo</option>
+      <option value="trapezio">Trapézio</option>
+      <option value="losango">Losango</option>
+      <option value="triangulo">Triângulo</option>
+      <option value="equilatero">Triângulo Equilátero</option>
+      <option value="circulo">Círculo</option>
+      <option value="coroa">Coroa do Círculo</option>
+      <option value="setor">Setor do Círculo</option>
+    </select>
+
+    <form id="formulario">
+      <div id="campos"></div>
+      <button type="button" onclick="calcular()">Calcular</button>
+    </form>
+
+    <p id="resultado"></p>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
